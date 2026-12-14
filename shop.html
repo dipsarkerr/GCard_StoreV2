@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | GCard Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Schibsted+Grotesk:wght@400;500;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+  <main class="wrap">
+    <h1 class="page" id="title">All products</h1>
+    <div class="shop">
+      <details class="side-cats" open>
+        <summary>Brands</summary>
+        <div id="brands"></div>
+      </details>
+      <div>
+        <div class="tools">
+          <input type="search" id="search" placeholder="Filter this list" aria-label="Filter this list">
+          <select id="region" aria-label="Region"></select>
+          <select id="sort" aria-label="Sort by">
+            <option value="popular">Popular first</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+        <p id="result" role="status"></p>
+        <ul class="grid" id="list"></ul>
+        <div class="panel" id="empty" hidden><p>Nothing to show. Clear the filters, or <a href="request.html">request a product</a>.</p></div>
+      </div>
+    </div>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

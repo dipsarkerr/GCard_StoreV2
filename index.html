@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GCard Store | Gift cards paid in taka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Schibsted+Grotesk:wght@400;500;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <main class="wrap">
+    <div class="banner">
+      <div class="slides">
+        <div class="slide on">
+          <div>
+            <h1>Gift cards.<br><span class="mark">Paid in taka.</span></h1>
+            <p class="lead">Apple, Steam, PlayStation, Netflix and more. Pay with bKash, Nagad or Rocket.</p>
+            <a class="btn" href="shop.html?cat=giftcard">Browse gift cards</a>
+          </div>
+          <div class="stack" aria-hidden="true"><span class="art" style="--c:#2b2b33"><img class="logo" src="images/logos/apple.svg" alt=""><strong>Apple</strong></span><span class="art" style="--c:#1b3a5c"><img class="logo" src="images/logos/steam.svg" alt=""><strong>Steam</strong></span><span class="art" style="--c:#a8141c"><img class="logo" src="images/logos/netflix.svg" alt=""><strong>Netflix</strong></span></div>
+        </div>
+        <div class="slide">
+          <div>
+            <h1>Game top-up.<br><span class="mark">No card needed.</span></h1>
+            <p class="lead">PUBG Mobile UC, Free Fire diamonds and more, sent to your player ID.</p>
+            <a class="btn" href="shop.html?cat=topup">Top up a game</a>
+          </div>
+          <div class="stack" aria-hidden="true"><span class="art" style="--c:#7a5c12"><img class="logo" src="images/logos/pubg.svg" alt=""><strong>PUBG</strong></span><span class="art" style="--c:#a8480a"><img class="plate" src="images/logos/freefire.svg" alt=""><strong>Free Fire</strong></span><span class="art" style="--c:#1e4f8f"><img class="plate" src="images/logos/mlbb.png" alt=""><strong>Mobile Legends</strong></span></div>
+        </div>
+        <div class="slide">
+          <div>
+            <h1>Subscriptions.<br><span class="mark">No dollar card.</span></h1>
+            <p class="lead">YouTube Premium, Spotify, Microsoft 365 and VPN plans.</p>
+            <a class="btn" href="shop.html?cat=subscription">See plans</a>
+          </div>
+          <div class="stack" aria-hidden="true"><span class="art" style="--c:#b3101c"><img class="logo" src="images/logos/youtube.svg" alt=""><strong>YouTube</strong></span><span class="art" style="--c:#137a39"><img class="logo" src="images/logos/spotify.svg" alt=""><strong>Spotify</strong></span><span class="art" style="--c:#3550c8"><img class="logo" src="images/logos/nordvpn.svg" alt=""><strong>NordVPN</strong></span></div>
+        </div>
+      </div>
+      <div class="dots">
+        <button type="button" aria-label="Show gift cards"></button>
+        <button type="button" aria-label="Show game top-up"></button>
+        <button type="button" aria-label="Show subscriptions"></button>
+      </div>
+    </div>
+
+    <section>
+      <h2>Special deals</h2>
+      <div id="deals"></div>
+    </section>
+
+    <div id="sections"></div>
+
+    <section>
+      <h2>Sample reviews</h2>
+      <div id="reviews"></div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="rows">
+        <li class="row lit"><span class="block">01</span><div class="body"><h3>Choose a product</h3><p>Check the amount and the region.</p></div></li>
+        <li class="row"><span class="block">02</span><div class="body"><h3>Send the money</h3><p>Pay from your mobile wallet and enter the transaction ID.</p></div></li>
+        <li class="row"><span class="block">03</span><div class="body"><h3>Get your order</h3><p>We check the payment, then send your code or top-up.</p></div></li>
+      </ol>
+    </section>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
